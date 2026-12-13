@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Camille Villa — Ingénieure logicielle Full-Stack</title>
+  <meta name="description" content="Portfolio de Camille Villa, ingénieure logicielle Full-Stack (React, Next.js, TypeScript, Node.js) diplômée d'Epitech." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%233b82f6'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-size='28' font-weight='700' fill='white'>CV</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    // Applique le thème enregistré avant l'affichage (évite un flash)
+    const saved = localStorage.getItem('theme');
+    if (saved) document.documentElement.dataset.theme = saved;
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="logo" aria-label="Accueil">
+        <span class="logo__mark">CV</span>
+        <span class="logo__text">camille<span class="accent">.villa</span></span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">À propos</a>
+        <a href="#skills">Compétences</a>
+        <a href="#projects">Projets</a>
+        <a href="#experience">Parcours</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Basculer le thème clair/sombre" title="Thème clair / sombre">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="icon-btn burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="mono kicker">&gt; Bonjour, je suis</p>
+          <h1>Camille Villa</h1>
+          <h2 class="hero__role">
+            Ingénieure logicielle <span class="gradient">Full-Stack</span>
+          </h2>
+          <p class="hero__lead">
+            Diplômée d'un Master Epitech, je conçois des applications web et mobiles depuis 2018 :
+            de la start-up au grand groupe comme <strong>Rakuten</strong>, jusqu'à mes missions en freelance.
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">Voir mes projets</a>
+            <a href="#contact" class="btn btn--ghost">Me contacter</a>
+          </div>
+          <ul class="hero__meta mono">
+            <li><span class="dot"></span>Disponible en freelance</li>
+            <li>Montpellier · Télétravail</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="avatar">
+            <span>CV</span>
+          </div>
+          <div class="terminal">
+            <div class="terminal__bar"><i></i><i></i><i></i><span class="mono">~/camille</span></div>
+            <pre class="mono terminal__body"><span class="c-muted">$</span> whoami
+<span class="c-accent">camille.villa</span> — software engineer
+<span class="c-muted">$</span> cat stack.txt
+React · Next.js · TypeScript
+Node.js · Docker · PostgreSQL
+<span class="c-muted">$</span> <span class="cursor">▋</span></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="mono num">01.</span> À propos</h2>
+        <div class="about reveal">
+          <div class="about__text">
+            <p>
+              Ingénieure logicielle formée à <strong>Epitech</strong> (Montpellier, Barcelone, Berlin, Paris),
+              j'ai acquis une expérience variée en micro-entreprise, en start-up et en grand groupe.
+              Après trois ans sur le moteur de lecture de <strong>Rakuten Kobo</strong>,
+              je développe aujourd'hui en freelance <strong>Toptigo</strong>, une plateforme SaaS d'audit SEO.
+            </p>
+            <p>
+              Git et le GitFlow font partie de mon quotidien (MR, revues de code, tests), et je documente
+              systématiquement mes développements. Formée aux méthodes agiles, j'aime la communication directe
+              au sein d'une équipe.
+            </p>
+            <p>
+              Curieuse, je touche aussi au DevOps (CI/CD, Docker, Jenkins), à l'IoT et à l'électronique :
+              serveur maison sur une machine de récupération, Arduino, Home Assistant, miroir connecté…
+            </p>
+          </div>
+          <ul class="about__cards">
+            <li class="card stat"><strong>2018</strong><span>première expérience pro</span></li>
+            <li class="card stat"><strong>Master</strong><span>Epitech · Promo 2022</span></li>
+            <li class="card stat"><strong>Web + Mobile</strong><span>front, back &amp; DevOps</span></li>
+            <li class="card stat"><strong>FR / EN</strong><span>Anglais TOEIC 770</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPÉTENCES ============ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="mono num">02.</span> Compétences</h2>
+        <div class="skills">
+          <article class="card skill reveal">
+            <h3><span class="skill__icon">&lt;/&gt;</span> Front-end</h3>
+            <ul class="tags">
+              <li>React</li><li>Next.js</li><li>TypeScript</li><li>JavaScript</li>
+              <li>Angular</li><li>HTML</li><li>CSS / SCSS</li>
+            </ul>
+          </article>
+          <article class="card skill reveal">
+            <h3><span class="skill__icon">{ }</span> Back-end &amp; données</h3>
+            <ul class="tags">
+              <li>Node.js</li><li>Express</li><li>API REST</li><li>PostgreSQL</li>
+              <li>SQLite</li><li>MySQL</li><li>Stripe</li><li>OAuth</li>
+            </ul>
+          </article>
+          <article class="card skill reveal">
+            <h3><span class="skill__icon">▣</span> Mobile</h3>
+            <ul class="tags">
+              <li>React Native</li><li>Firebase</li><li>Kotlin</li><li>C#</li>
+            </ul>
+          </article>
+          <article class="card skill reveal">
+            <h3><span class="skill__icon">⚙</span> DevOps &amp; outils</h3>
+            <ul class="tags">
+              <li>Git / GitFlow</li><li>GitLab</li><li>Docker</li><li>Jenkins</li>
+              <li>AWS (CI/CD)</li><li>Linux / Ubuntu</li><li>Bash</li><li>VS Code</li>
+            </ul>
+          </article>
+          <article class="card skill reveal">
+            <h3><span class="skill__icon">λ</span> Notions</h3>
+            <ul class="tags tags--soft">
+              <li>Python</li><li>PHP</li><li>Laravel</li><li>C / C++</li>
+              <li>Arduino</li><li>Haskell</li><li>Pascal (Inno Setup)</li>
+            </ul>
+          </article>
+          <article class="card skill reveal">
+            <h3><span class="skill__icon">✦</span> Méthodes</h3>
+            <ul class="tags tags--soft">
+              <li>Agile / Scrum</li><li>Revue de code</li><li>Tests</li>
+              <li>Documentation</li><li>Télétravail</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETS ============ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="mono num">03.</span> Projets</h2>
+        <div class="projects">
+
+          <article class="card project project--featured reveal">
+            <div class="project__head">
+              <span class="mono project__label">Projet phare · Freelance</span>
+              <h3>Toptigo</h3>
+            </div>
+            <p>
+              Plateforme SaaS d'audit et d'analyse SEO. Audit gratuit de site, tableau de bord,
+              suivi de mots-clés, intégration Google Search Console, abonnements Stripe et console
+              d'administration. Elle est déclinée en plugin WordPress et en application Shopify.
+            </p>
+            <ul class="project__points">
+              <li>Authentification e-mail et Google OAuth, vérification et réinitialisation par e-mail</li>
+              <li>Endpoints d'API sécurisés : validation, assainissement des entrées, protection anti-abus</li>
+              <li>Exploration automatique des sites, onboarding, e-mails de relance automatisés</li>
+            </ul>
+            <ul class="tags">
+              <li>Next.js 15</li><li>React 19</li><li>TypeScript</li><li>Stripe</li>
+              <li>Google APIs</li><li>SQLite</li><li>WordPress</li><li>Shopify</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://toptigo.fr" target="_blank" rel="noopener" class="link-arrow">Voir le site</a>
+            </div>
+          </article>
+
+          <article class="card project reveal">
+            <div class="project__head">
+              <span class="mono project__label">Rakuten Kobo</span>
+              <h3>Universal Renderer</h3>
+            </div>
+            <p>
+              API et moteur d'affichage et de traitement des livres numériques (EPUB) qui alimente
+              le lecteur en ligne de kobo.com.
+            </p>
+            <ul class="tags"><li>TypeScript</li><li>EPUB</li><li>API</li></ul>
+          </article>
+
+          <article class="card project reveal">
+            <div class="project__head">
+              <span class="mono project__label">Rakuten DX</span>
+              <h3>AppBuilder &amp; eCare</h3>
+            </div>
+            <p>
+              SaaS de création d'applications mobiles : nouvelles fonctionnalités, correction de bugs,
+              documentation et tests. Création de composants pour l'application d'un opérateur télécom japonais.
+            </p>
+            <ul class="tags"><li>React Native</li><li>React</li><li>Mobile</li></ul>
+          </article>
+
+          <article class="card project reveal">
+            <div class="project__head">
+              <span class="mono project__label">Camatau · Freelance</span>
+              <h3>Logiciel de gestion événementielle B2B</h3>
+            </div>
+            <p>
+              Développement de plusieurs fonctionnalités clés du logiciel de la start-up, puis mise en place
+              et maintenance de la CI/CD sur AWS.
+            </p>
+            <ul class="tags"><li>Full-Stack</li><li>AWS</li><li>CI/CD</li></ul>
+          </article>
+
+          <article class="card project reveal">
+            <div class="project__head">
+              <span class="mono project__label">VogoSport</span>
+              <h3>Monitoring &amp; automatisation</h3>
+            </div>
+            <p>
+              Outil d'automatisation du déploiement des serveurs installés dans les stades, site de monitoring
+              du parc (API PRTG) et tableau de statistiques sur les utilisateurs de l'app.
+            </p>
+            <ul class="tags"><li>Web</li><li>API PRTG</li><li>Automatisation</li></ul>
+          </article>
+
+          <article class="card project reveal">
+            <div class="project__head">
+              <span class="mono project__label">Perso</span>
+              <h3>Homelab &amp; IoT</h3>
+            </div>
+            <p>
+              Serveur auto-hébergé sur un ordinateur de récupération (Ubuntu + Docker), domotique avec
+              Home Assistant, projets Arduino et miroir connecté.
+            </p>
+            <ul class="tags"><li>Docker</li><li>Ubuntu</li><li>Arduino</li><li>Home Assistant</li></ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARCOURS ============ -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h2 class="section__title reveal"><span class="mono num">04.</span> Parcours</h2>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="mono timeline__date">Depuis juin 2025</span>
+            <h3>Développeuse Full-Stack Freelance · <span class="accent">Toptigo</span></h3>
+            <p>Conception et développement de la plateforme SaaS d'audit SEO, de l'authentification au paiement.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="mono timeline__date">Août 2022 → Févr. 2025</span>
+            <h3>Software Engineer II · <span class="accent">Rakuten Kobo</span></h3>
+            <p>Toronto / Darmstadt, en télétravail. Moteur d'affichage EPUB du lecteur en ligne de kobo.com.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="mono timeline__date">Oct. 2021 → Juil. 2022</span>
+            <h3>Développeuse Front Web / Mobile · <span class="accent">Rakuten DX</span></h3>
+            <p>Montpellier. Projets AppBuilder (SaaS) et eCare.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="mono timeline__date">Juin 2020 → Juin 2021</span>
+            <h3>Consultante Web Full-Stack Freelance · <span class="accent">Camatau</span></h3>
+            <p>En télétravail depuis Barcelone et Berlin. Logiciel B2B de gestion événementielle.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="mono timeline__date">Sept. 2019 → Mars 2020</span>
+            <h3>DevOps (alternance) · <span class="accent">Camatau</span></h3>
+            <p>Mise en place et maintenance de la CI/CD sur AWS.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="mono timeline__date">Juil. 2018 → Déc. 2018</span>
+            <h3>Web Full-Stack (stage) · <span class="accent">VogoSport</span></h3>
+            <p>Automatisation des déploiements, monitoring et statistiques.</p>
+          </li>
+          <li class="timeline__item timeline__item--edu reveal">
+            <span class="mono timeline__date">2017 → 2022</span>
+            <h3>Master Expert en informatique · <span class="accent">Epitech</span></h3>
+            <p>Montpellier, Barcelone, Berlin et Paris, avec une alternance de cinq ans en entreprise.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact card reveal">
+          <p class="mono kicker">05. Et maintenant ?</p>
+          <h2>Travaillons ensemble</h2>
+          <p>
+            Un projet web ou mobile, une mission en freelance ou simplement une question ?
+            Écrivez-moi, je réponds rapidement.
+          </p>
+          <a href="mailto:camille.villa@laposte.net" class="btn btn--primary btn--lg">camille.villa@laposte.net</a>
+          <ul class="socials">
+            <li><a href="https://www.linkedin.com/in/camillevilla-dev" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.malt.fr/profile/camillevilla" target="_blank" rel="noopener">Malt</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container mono">
+      © <span id="year"></span> Camille Villa · Conçu et codé à la main
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
