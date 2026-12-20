@@ -1,6 +1,6 @@
 # Portfolio — Camille Villa
 
-Site statique (HTML / CSS / JS, sans dépendance), thème sombre par défaut et bascule clair.
+Site statique (HTML / CSS / JS, sans dépendance).
 
 ## Lancer en local
 Ouvrir `index.html` dans un navigateur.
@@ -19,7 +19,15 @@ Ouvrir `index.html` dans un navigateur.
 3. Sur GitHub : **Settings → Pages → Source : Deploy from a branch → `main` / `(root)` → Save**.
 4. Après 1 à 2 minutes, le site est en ligne sur `https://<ton-pseudo>.github.io/<nom-du-depot>/`.
 
-## Ajouter une photo plus tard
-Placer `photo.jpg` dans le dossier et remplacer `<span>CV</span>` dans `.avatar` (index.html) par
-`<img src="photo.jpg" alt="Camille Villa">`, puis ajouter dans style.css :
-`.avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }`
+## Ajouter un logo
+Placer le fichier dans `images/`, puis copier une ligne de la liste « J'ai travaillé pour » dans `index.html`.
+
+## Changer les couleurs
+Elles sont toutes en haut de `style.css` (`--nuit`, `--canard`, `--pluie`, `--feuille`).
+
+## Ajouter une capture
+Placer l'image dans `images/`, puis copier le bloc `<div class="vue">` d'un projet existant.
+
+## Afficher un site dans la page
+Un bouton avec `data-site` charge le site au clic (voir `script.js`). Certains sites refusent
+d'être affichés ainsi : garder le lien « Ouvrir » à côté.
